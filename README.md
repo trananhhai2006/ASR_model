@@ -1,3 +1,16 @@
+[![Speech Recognition · Python · CTC · Wav2Vec2](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/ASR_model.svg)](https://github.com/trananhhai2006)
+
+# ASR · Nhận dạng tiếng nói
+
+| Tổng quan | Speech Recognition |
+| --- | --- |
+| Kiến trúc | Âm thanh được chuẩn hóa về 16 kHz trước bước huấn luyện CTC và giải mã văn bản. |
+| Kết quả thực nghiệm | [Nhật ký huấn luyện](src/training_log_extracted.csv) ghi nhận Train Loss giảm từ 1,956 xuống 0,945 trong ba epoch đầu. Val Loss ở ba epoch này là `N/A`. |
+| Bắt đầu | Mở `notebooks/preprocess.ipynb` để kiểm tra đường dẫn dữ liệu, sau đó xem `train_ctc.ipynb` và `inference.ipynb` trong cùng thư mục. Cần chuẩn bị dữ liệu và checkpoint tương ứng. |
+
+## Cấu trúc dự kiến
+
+```text
 model_ai_asr/
 │
 ├── data/
@@ -30,3 +43,5 @@ model_ai_asr/
 ├── requirements.txt
 └── README.md
     environment.yml
+
+```
