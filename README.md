@@ -1,4 +1,31 @@
-[![Speech Recognition · Python · CTC · Wav2Vec2](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/ASR_model.svg)](https://github.com/trananhhai2006)
+[![TAH · Speech Recognition · Speech processing](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/assets/banners/ASR_model-v3.svg)](https://github.com/trananhhai2006)
+
+## Speech Recognition · Training logged
+
+Convert speech recordings into text with CTC. **Training loss logged · validation pending.**
+
+### Problem and objective
+
+Explore how a speech recognizer maps variable-length recordings to transcripts.
+
+| Project overview | Implementation |
+| --- | --- |
+| Dataset and inputs | The project plan references LibriSpeech and custom audio, resampled to 16 kHz with split manifests. |
+| Method and architecture | Prepare audio and tokenizer → train with CTC → decode model outputs → compare transcripts. |
+| Technology stack | PyTorch · torchaudio · Jupyter |
+| Repository structure | [notebooks](notebooks) · [src/training_log_extracted.csv](src/training_log_extracted.csv) · [src](src) |
+
+### Installation and usage
+
+Install `requirements.txt` with pip. Check paths in `notebooks/preprocess.ipynb` and `notebooks/train_ctc.ipynb`. Inference requires a compatible checkpoint.
+
+### Experimental results, limitations and next steps
+
+Training loss fell from 1.956 to 0.945 over the first three epochs. Validation loss is unavailable for those rows. Measure word error rate on held-out speech.
+
+**Author and project context** · [Tran Anh Hai](https://github.com/trananhhai2006) · Speech processing. See the original Vietnamese documentation below for scope and credits.
+
+---
 
 # ASR · Nhận dạng tiếng nói
 
